@@ -7,8 +7,7 @@
 - Too sour (agrio) : increase temp or grind finer
 - Usar agua electropura (mejor balance de minerales)
 - No congelar los granos, guardarlos hermeticos. 
-- Que no estén muy quemados ni aceitosos
-- Congelar un litro de leche, sacar y voltear y dejar que escurra la crema mientras se derrite dentro del refri y se separa del agua. 
+- Que no estén muy quemados ni aceitosos 
 
 - Buttermilk: 1 tablespoon of white vinegar or lemon juice for each 1 cup of milk. Let rest for 5-10min until curdles.
 
